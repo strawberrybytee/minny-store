@@ -1,0 +1,20 @@
+const products = [
+  {
+    id: "netflix",
+    name: "Netflix Premium",
+    category: "Streaming",
+    available: true
+  },
+  {
+    id: "digital",
+    name: "Digital Products",
+    category: "Digital",
+    available: true
+  },
+  {
+    id: "worksheet",
+    name: "Worksheets",
+    category: "Education",
+    available: true
+  }
+];
