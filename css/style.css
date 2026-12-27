@@ -1,0 +1,436 @@
+:root {
+  --cream: #f8f3ef;
+  --white: #fffdfb;
+  --pink: #ead2d0;
+  --pink-dark: #c58f91;
+  --brown: #594438;
+  --muted: #a18d82;
+  --line: #e9dfd8;
+  --soft: #f1e7e1;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--white);
+  color: var(--brown);
+  font-family: 'DM Sans', sans-serif;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.announcement {
+  background: var(--brown);
+  color: white;
+  text-align: center;
+  padding: 10px;
+  font-size: 11px;
+  letter-spacing: 1px;
+}
+
+.header {
+  min-height: 76px;
+  padding: 0 8%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--line);
+  background: var(--white);
+}
+
+.logo {
+  font-family: 'Playfair Display', serif;
+  font-size: 29px;
+  font-weight: 700;
+}
+
+.logo span {
+  color: var(--pink-dark);
+}
+
+.nav {
+  display: flex;
+  gap: 32px;
+}
+
+.nav a {
+  font-size: 12px;
+  color: var(--muted);
+  transition: .2s;
+}
+
+.nav a:hover {
+  color: var(--pink-dark);
+}
+
+.header-button,
+.primary-button {
+  background: var(--brown);
+  color: white;
+  padding: 13px 21px;
+  border-radius: 5px;
+  font-size: 11px;
+  letter-spacing: .5px;
+}
+
+.hero {
+  min-height: 570px;
+  padding: 85px 10%;
+  background: var(--cream);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.hero-content {
+  max-width: 520px;
+}
+
+.eyebrow {
+  color: var(--pink-dark);
+  font-size: 10px;
+  letter-spacing: 2px;
+  font-weight: 700;
+}
+
+.hero h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(48px, 7vw, 76px);
+  line-height: 1.12;
+  margin: 22px 0;
+  font-weight: 500;
+}
+
+.hero h1 span {
+  color: var(--pink-dark);
+  font-style: italic;
+}
+
+.hero-content p,
+.help-section p {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 2;
+  max-width: 390px;
+}
+
+.hero-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 28px;
+  flex-wrap: wrap;
+}
+
+.secondary-button {
+  border: 1px solid var(--line);
+  padding: 13px 21px;
+  border-radius: 5px;
+  font-size: 11px;
+}
+
+.hero-note {
+  margin-top: 35px;
+  font-size: 11px;
+  color: var(--muted);
+}
+
+.hero-note span {
+  color: var(--pink-dark);
+}
+
+.hero-decoration {
+  width: 320px;
+  height: 320px;
+  display: grid;
+  place-items: center;
+}
+
+.deco-circle {
+  width: 290px;
+  height: 290px;
+  border-radius: 50%;
+  background: var(--pink);
+  display: grid;
+  place-items: center;
+  position: relative;
+}
+
+.deco-card {
+  width: 190px;
+  height: 220px;
+  background: var(--white);
+  border-radius: 8px;
+  padding: 25px 20px;
+  box-shadow: 0 15px 40px #59443820;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transform: rotate(-5deg);
+}
+
+.deco-small,
+.deco-bottom {
+  font-size: 8px;
+  color: var(--muted);
+  letter-spacing: 1px;
+}
+
+.deco-card strong {
+  font-family: 'Playfair Display', serif;
+  font-size: 31px;
+  line-height: 1.2;
+}
+
+.deco-star,
+.deco-heart {
+  position: absolute;
+  font-size: 35px;
+  color: white;
+}
+
+.deco-star {
+  top: 20px;
+  right: 20px;
+}
+
+.deco-heart {
+  bottom: 20px;
+  left: 20px;
+}
+
+.benefits {
+  padding: 23px 8%;
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 15px;
+  border-bottom: 1px solid var(--line);
+  font-size: 11px;
+  color: var(--muted);
+}
+
+.shop-section,
+.how-section {
+  padding: 100px 10%;
+}
+
+.section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  margin-bottom: 40px;
+}
+
+.section-heading h2,
+.how-section h2,
+.help-section h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 37px;
+  font-weight: 500;
+  margin: 12px 0;
+}
+
+.section-heading p {
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.collection-count {
+  font-size: 9px;
+  color: var(--muted);
+  letter-spacing: 1px;
+}
+
+.category-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.category-card {
+  min-height: 260px;
+  border-radius: 7px;
+  padding: 25px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  transition: .25s;
+}
+
+.category-card:hover {
+  transform: translateY(-5px);
+}
+
+.netflix-card {
+  background: #f2e2df;
+}
+
+.digital-card {
+  background: #eee6dc;
+}
+
+.worksheet-card {
+  background: #e8e5dc;
+}
+
+.category-icon {
+  font-size: 28px;
+  margin-bottom: 25px;
+}
+
+.category-label {
+  font-size: 9px;
+  letter-spacing: 1.5px;
+  color: var(--muted);
+}
+
+.category-card h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 29px;
+  font-weight: 500;
+  margin: 12px 0;
+}
+
+.category-link {
+  margin-top: auto;
+  font-size: 10px;
+}
+
+.how-section {
+  background: var(--cream);
+}
+
+.steps-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+  margin-top: 40px;
+}
+
+.step-card {
+  background: var(--white);
+  padding: 25px 20px;
+  border-radius: 6px;
+}
+
+.step-card > span {
+  color: var(--pink-dark);
+  font-size: 12px;
+}
+
+.step-card h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 22px;
+  margin: 18px 0 10px;
+}
+
+.step-card p {
+  font-size: 11px;
+  line-height: 1.8;
+  color: var(--muted);
+}
+
+.help-section {
+  padding: 75px 10%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 30px;
+}
+
+.footer {
+  background: var(--cream);
+  padding: 45px 10%;
+  text-align: center;
+}
+
+.footer p {
+  font-size: 11px;
+  margin: 10px 0;
+  color: var(--muted);
+}
+
+.footer > span {
+  font-size: 9px;
+  color: var(--muted);
+}
+
+@media (max-width: 760px) {
+  .header {
+    padding: 18px 6%;
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+
+  .nav {
+    order: 3;
+    width: 100%;
+    overflow-x: auto;
+    gap: 20px;
+    padding: 8px 0;
+  }
+
+  .header-button {
+    padding: 10px 13px;
+  }
+
+  .hero {
+    padding: 65px 7%;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .hero-decoration {
+    align-self: center;
+    width: 100%;
+    max-width: 320px;
+  }
+
+  .category-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .shop-section,
+  .how-section {
+    padding: 70px 7%;
+  }
+
+  .section-heading {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+  }
+
+  .steps-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .help-section {
+    padding: 60px 7%;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .benefits {
+    justify-content: flex-start;
+    padding: 20px 7%;
+  }
+}
+
+@media (max-width: 390px) {
+  .steps-grid {
+    grid-template-columns: 1fr;
+  }
+}
